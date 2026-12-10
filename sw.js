@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mathepfad-atelier-v11';
+const CACHE_NAME = 'mathepfad-atelier-v12';
 const PRECACHE = [
   './',
   './index.html',

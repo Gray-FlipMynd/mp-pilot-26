@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mathepfad-atelier-v7';
+const CACHE_NAME = 'mathepfad-atelier-v8';
 const PRECACHE = [
   './',
   './index.html',
@@ -8,7 +8,6 @@ const PRECACHE = [
   './assets/tiles_32.png',
   './assets/crops_32.png',
   './assets/chars_32.png',
-  './assets/chars_mask.png',
   './assets/world_32.png',
   './assets/wildlife_hd.png',
   './assets/portraits_hd.png',
@@ -43,8 +42,9 @@ self.addEventListener('fetch', event => {
           if (res && res.status === 200) {
             const clone = res.clone();
             caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+            return res;
           }
-          return res;
+          return caches.match(event.request).then(r => r || caches.match('./index.html') || res);
         })
         .catch(() => caches.match(event.request).then(r => r || caches.match('./index.html')))
     );

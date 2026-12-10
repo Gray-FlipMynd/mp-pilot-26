@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mathepfad-atelier-v6';
+const CACHE_NAME = 'mathepfad-atelier-v7';
 const PRECACHE = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const PRECACHE = [
   './assets/tiles_32.png',
   './assets/crops_32.png',
   './assets/chars_32.png',
+  './assets/chars_mask.png',
   './assets/world_32.png',
   './assets/wildlife_hd.png',
   './assets/portraits_hd.png',

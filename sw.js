@@ -1,4 +1,4 @@
-const CACHE_NAME = 'matholia-v16';
+const CACHE_NAME = 'matholia-v17';
 const PRECACHE = [
   './',
   './index.html',

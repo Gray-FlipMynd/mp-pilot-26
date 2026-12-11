@@ -1,4 +1,4 @@
-const CACHE_NAME = 'matholia-v15';
+const CACHE_NAME = 'matholia-v16';
 const PRECACHE = [
   './',
   './index.html',
@@ -12,6 +12,7 @@ const PRECACHE = [
   './assets/wildlife_hd.png',
   './assets/portraits_hd.png',
   './assets/pets_hd.png',
+  './assets/interior_hd.jpg',
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];
